@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>وقاء — دليل الدواء</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Layout: one plain column, no cards. A single colour per medicine marks its name and headings. */
+:root{--bg:#ffffff;--ink:#14262a;--mute:#5d6f73;--line:#e1e7e8;--brand:#0b6b63;--warn:#9a3f08;--warnbg:#fff5ea;--ac:#0b6b63;
+--body:"IBM Plex Sans Arabic","Segoe UI",Tahoma,system-ui,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.8}
+.wrap{max-width:540px;margin:0 auto;padding:12px 18px 40px}
+h1,h2,p,ul,ol{margin:0;padding:0}
+a{color:inherit}a:focus-visible{outline:3px solid var(--brand);outline-offset:3px}
+.view{display:none;--act:var(--ac)}.view.on{display:block}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-next" viewBox="0 0 24 24"><path d="M14.500 6l-6 6 6 6"/></symbol></svg>
+
+<div class="wrap">
+
+<style>
+.top{display:flex;align-items:center;gap:10px;padding:4px 0 12px;border-bottom:1px solid var(--line);margin-bottom:18px}
+.logo{width:34px;height:34px;border-radius:10px;background:var(--brand);display:grid;place-items:center;flex:none}
+.logo svg{width:20px;height:20px;stroke:var(--bg);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.top b{font-size:19px;font-weight:700;line-height:1.3;display:block}
+.top small{display:none}
+.back{margin-inline-start:auto;display:flex;align-items:center;gap:2px;font-size:14.5px;font-weight:600;text-decoration:none;color:var(--brand);padding:6px 0}
+.back svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:2.200;stroke-linecap:round;stroke-linejoin:round;transform:scaleX(-1)}
+.back[hidden]{display:none}
+</style>
+<header class="top">
+  <div class="logo"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.500-3 8.300-7 10-4-1.700-7-5.500-7-10V6l7-3z"/><path d="M12 9v6M9 12h6"/></svg></div>
+  <div><b>وقاء</b><small>دليلك المبسّط لدوائك</small></div>
+  <a class="back" id="back" href="#home" hidden><svg><use href="#i-next"/></svg>كل الأدوية</a>
+</header>
+
+<style>
+.lead{color:var(--mute);margin-bottom:6px}
+.item{display:flex;align-items:center;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--ac);flex:none}
+.item b{font-size:18px;font-weight:700;line-height:1.5}
+.item i{font-style:normal;font-size:13.5px;color:var(--mute);margin-inline-start:8px}
+.item span{display:block;color:var(--mute);font-size:14.5px;line-height:1.5}
+.item .go{margin-inline-start:auto;width:18px;height:18px;stroke:var(--mute);fill:none;stroke-width:2.200;stroke-linecap:round;stroke-linejoin:round;flex:none}
+</style>
+<section class="view" id="v-home">
+  <p class="lead">اختر الدواء، أو امسح رمز QR الموجود على عبوته.</p>
+  <nav class="list">
+    <a class="item" href="#isotears" style="--ac:#1c6bb5"><i class="dot"></i><div><b>أيزوتيرز</b><i>Isotears</i><span>دموع صناعية · قطرة للعين</span></div><svg class="go"><use href="#i-next"/></svg></a>
+    <a class="item" href="#opticyclin" style="--ac:#7b2d9b"><i class="dot"></i><div><b>أوبتيسايكلين</b><i>Opticyclin</i><span>مضاد حيوي · مرهم للعين</span></div><svg class="go"><use href="#i-next"/></svg></a>
+    <a class="item" href="#apisal" style="--ac:#12847f"><i class="dot"></i><div><b>أبيسال</b><i>Apisal</i><span>محلول ملحي · قطرة للعين والأنف</span></div><svg class="go"><use href="#i-next"/></svg></a>
+    <a class="item" href="#apihist" style="--ac:#a3223f"><i class="dot"></i><div><b>أبيهيست</b><i>Apihist</i><span>مضاد للحساسية والاحتقان · قطرة للعين والأنف</span></div><svg class="go"><use href="#i-next"/></svg></a>
+    <a class="item" href="#candid" style="--ac:#0e7c9c"><i class="dot"></i><div><b>كانديد</b><i>Candid</i><span>مضاد للفطريات · قطرة للأذن</span></div><svg class="go"><use href="#i-next"/></svg></a>
+  </nav>
+</section>
+
+<style>
+.hero{border-inline-start:5px solid var(--act);padding-inline-start:14px;margin-bottom:18px}
+.tag{font-size:13.5px;font-weight:600;color:var(--mute)}
+.hero h1{font-size:30px;font-weight:700;line-height:1.4;color:var(--act)}
+.hero .en{font-size:14px;color:var(--mute);direction:ltr;text-align:right}
+.hero p{margin-top:8px;font-size:17px;font-weight:500}
+.facts{border-top:1px solid var(--line);margin-bottom:6px}
+.facts div{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line)}
+.facts small{color:var(--mute);font-size:15px;flex:none}
+.facts b{font-size:15.5px;font-weight:600;text-align:left}
+.card{padding:18px 0 4px}
+.card h2{font-size:18px;font-weight:700;color:var(--act);margin-bottom:6px}
+.card ul{padding-inline-start:20px}
+.card li{margin-bottom:5px}
+.card li::marker{color:var(--act)}
+.steps{padding-inline-start:22px}
+.steps li::marker{font-weight:700}
+.note{font-size:15px;color:var(--mute);margin-top:6px}
+.card.warn{background:var(--warnbg);border-radius:12px;padding:14px 16px 10px;margin-top:18px;--act:var(--warn)}
+.comp{font-size:15px;color:var(--mute)}
+.comp b{color:var(--ink);font-weight:600}
+</style>
+
+<!-- ISOTEARS -->
+<section class="view" id="v-isotears" style="--ac:#1c6bb5">
+  <div class="hero">
+    <span class="tag">قطرة عينية معقمة</span>
+    <h1>أيزوتيرز</h1>
+    <div class="en">ISOTEARS® · Artificial Tears</div>
+    <p>دموع صناعية ترطّب العين وتخفف الجفاف والتهيّج.</p>
+  </div>
+  <div class="facts">
+    <div><small>الحجم</small><b>15 مل</b></div>
+    <div><small>مكان الاستعمال</small><b>العين فقط</b></div>
+    <div><small>بعد الفتح</small><b>تُتلف بعد 4 أسابيع</b></div>
+    <div><small>الحفظ</small><b>أقل من 25°م</b></div>
+  </div>
+  <div class="card"><h2>لماذا يُستعمل؟</h2>
+    <ul><li>جفاف العين الناتج عن نقص الدموع.</li><li>الإحساس بالحرقة أو الحكة أو وجود رمل في العين، وتعب العين واحمرارها.</li><li>التهيّج من الشاشات أو المكيّف أو الهواء والغبار.</li></ul></div>
+  <div class="card"><h2>كيف أستعمله؟</h2>
+    <ol class="steps"><li>اغسل يديك جيداً.</li><li>أمِل رأسك للخلف واسحب الجفن السفلي برفق.</li><li>ضع قطرة إلى قطرتين داخل الجفن السفلي، وكرّر عند الحاجة أو حسب إرشاد الطبيب.</li><li>أغمض عينك دقيقة، ثم أغلق العبوة بإحكام.</li></ol></div>
+  <div class="card warn"><h2>تنبيهات مهمة</h2>
+    <ul><li>لا تدع رأس القطارة يلمس العين أو أي سطح.</li><li>يحتوي على مادة حافظة (كلوريد البنزالكونيوم): انزع العدسات اللاصقة قبل الاستعمال وانتظر 15 دقيقة قبل إعادتها.</li><li>قد تشعر بتشوّش مؤقت في الرؤية. انتظر حتى يزول قبل القيادة.</li><li>اترك 5 دقائق على الأقل بينه وبين أي قطرة عين أخرى.</li><li>لا تستعمله إذا تعكّر المحلول أو تغيّر لونه، أو إذا كانت لديك حساسية لأحد مكوناته.</li></ul></div>
+  <div class="card"><h2>متى أراجع الطبيب؟</h2>
+    <ul><li>ألم في العين أو تغيّر في النظر أو احمرار شديد.</li><li>استمرار الأعراض أو ازديادها بعد 3 أيام.</li></ul></div>
+  <div class="card"><h2>التركيب</h2><p class="comp">كل 1 مل يحتوي على: <b>ديكستران 70</b> (1 ملغم) و<b>هيدروكسي بروبيل ميثيل سيليلوز</b> (3 ملغم). المادة الحافظة: كلوريد البنزالكونيوم (0.1 ملغم).<br>الشركة المصنّعة: عمّان للصناعات الدوائية (API)، الأردن.<br>مصدر المعلومات: النشرة المرفقة مع الدواء.</p></div>
+</section>
+
+<!-- OPTICYCLIN -->
+<section class="view" id="v-opticyclin" style="--ac:#7b2d9b">
+  <div class="hero">
+    <span class="tag">مرهم عيني · بوصفة طبية</span>
+    <h1>أوبتيسايكلين</h1>
+    <div class="en">OPTICYCLIN · Tetracycline HCl 1%</div>
+    <p>مضاد حيوي لعلاج التهابات العين البكتيرية.</p>
+  </div>
+  <div class="facts">
+    <div><small>الحجم</small><b>5 غم</b></div>
+    <div><small>مكان الاستعمال</small><b>العين فقط</b></div>
+    <div><small>الجرعة المعتادة</small><b>3–4 مرات يومياً، أو حسب الطبيب</b></div>
+    <div><small>الحفظ</small><b>أقل من 25°م</b></div>
+  </div>
+  <div class="card"><h2>لماذا يُستعمل؟</h2>
+    <ul><li>التهاب الملتحمة البكتيري (احمرار العين مع إفرازات).</li><li>التهاب الجفون والتهابات سطح العين البكتيرية.</li><li>قرحة القرنية والتراخوما (الرمد الحبيبي).</li><li>الوقاية من العدوى في جراحات العين ولدى حديثي الولادة، بقرار الطبيب.</li></ul></div>
+  <div class="card"><h2>كيف أستعمله؟</h2>
+    <ol class="steps"><li>اغسل يديك ونظّف العين من الإفرازات.</li><li>اسحب الجفن السفلي للأسفل لتكوين جيب صغير.</li><li>ضع شريطاً رفيعاً من المرهم (نحو 1 سم) داخل الجيب دون أن يلمس الأنبوب العين.</li><li>أغمض عينك دقيقة إلى دقيقتين وحرّكها ليتوزع المرهم.</li><li>للعدوى السطحية (البالغون والأطفال فوق 8 سنوات): 3 إلى 4 مرات يومياً. للتراخوما وغيرها جرعات يحددها الطبيب.</li></ol>
+    <p class="note">إذا نسيت جرعة فضعها حين تتذكر، ثم أكمل في الموعد المعتاد.</p></div>
+  <div class="card warn"><h2>تنبيهات مهمة</h2>
+    <ul><li>أكمل مدة العلاج كاملة حتى لو تحسّنت الأعراض.</li><li>لا تستعمله إذا كانت لديك حساسية من التتراسايكلين أو من اللانولين.</li><li>يسبب تشوّشاً مؤقتاً في الرؤية بعد وضعه. لا تقد السيارة حتى تتضح الرؤية.</li><li>لا تلبس العدسات اللاصقة أثناء فترة الالتهاب والعلاج.</li><li>تجنّب التعرض الطويل للشمس أثناء العلاج.</li><li>لا تستعمله مع مراهم الكورتيزون لفترات طويلة إلا بتوجيه الطبيب.</li><li>لا تستعمله إذا كان ختم الغطاء مكسوراً.</li><li>الأنبوب لشخص واحد فقط، فلا تشاركه مع غيرك.</li><li>في الحمل والرضاعة: بوصفة الطبيب وبحذر.</li></ul></div>
+  <div class="card"><h2>متى أراجع الطبيب؟</h2>
+    <ul><li>تورّم أو حكة شديدة أو طفح جلدي: أوقف المرهم وراجع الطبيب فوراً.</li><li>ألم شديد في العين أو ضعف في النظر.</li><li>إذا لم تتحسن الأعراض أو ازدادت.</li></ul></div>
+  <div class="card"><h2>التركيب</h2><p class="comp">كل 1 غم يحتوي على: <b>هيدروكلوريد التتراسايكلين</b> (10 ملغم). مواد غير فعالة: فازلين أبيض، زيت البارافين، كحول اللانولين.<br>الشركة المصنّعة: عمّان للصناعات الدوائية (API)، الأردن.<br>مصدر المعلومات: النشرة المرفقة مع الدواء.</p></div>
+</section>
+
+<!-- APISAL -->
+<section class="view" id="v-apisal" style="--ac:#12847f">
+  <div class="hero">
+    <span class="tag">قطرة عينية / أنفية معقمة</span>
+    <h1>أبيسال</h1>
+    <div class="en">APISAL · Sodium Chloride 0.9%</div>
+    <p>محلول ملحي معقّم لترطيب وتنظيف الأنف والعين.</p>
+  </div>
+  <div class="facts">
+    <div><small>الحجم</small><b>10 مل</b></div>
+    <div><small>مكان الاستعمال</small><b>الأنف أو العين</b></div>
+    <div><small>بعد الفتح</small><b>تُتلف بعد 4 أسابيع</b></div>
+    <div><small>الحفظ</small><b>بين 15 و25°م</b></div>
+  </div>
+  <div class="card"><h2>لماذا يُستعمل؟</h2>
+    <ul><li>ترطيب الأنف الجاف وتليين الإفرازات عند الزكام وانسداد الأنف.</li><li>تنظيف أنف الرضّع والأطفال قبل الرضاعة أو النوم.</li><li>ترطيب العين وغسلها من الغبار والمهيّجات.</li></ul></div>
+  <div class="card"><h2>كيف أستعمله؟</h2>
+    <ol class="steps"><li>اغسل يديك جيداً.</li><li><span><b>للأنف:</b> أمِل الرأس قليلاً وضع قطرة إلى قطرتين في كل فتحة عند الحاجة.</span></li><li><span><b>للعين:</b> اسحب الجفن السفلي وضع قطرة إلى قطرتين عند الحاجة.</span></li><li>امسح رأس القطارة بمنديل نظيف وأغلق العبوة.</li></ol>
+    <p class="note">محلول ملحي بسيط بلا مادة دوائية فعالة، ويُستعمل لمختلف الأعمار. للرضّع اتبع إرشاد الطبيب أو الصيدلي.</p></div>
+  <div class="card warn"><h2>تنبيهات مهمة</h2>
+    <ul><li>تجنّب أن يلمس رأس القطارة الأنف أو العين.</li><li>خصّص العبوة لشخص واحد، ولا تستعمل العبوة نفسها للأنف والعين معاً.</li><li>لا تستعمله إذا تعكّر المحلول أو مضى على فتحه أكثر من 4 أسابيع.</li><li>أوقف الاستعمال إذا ظهر تهيّج أو حكة.</li></ul></div>
+  <div class="card"><h2>متى أراجع الطبيب؟</h2>
+    <ul><li>استمرار انسداد الأنف أكثر من أسبوع، أو ترافقه مع حرارة مرتفعة.</li><li>صعوبة في التنفس أو الرضاعة عند الرضيع.</li><li>ألم أو احمرار مستمر في العين.</li></ul></div>
+  <div class="card"><h2>التركيب</h2><p class="comp">كل 1 مل يحتوي على: <b>كلوريد الصوديوم</b> (9 ملغم)، أي بتركيز 0.9%.<br>الشركة المصنّعة: عمّان للصناعات الدوائية (API)، الأردن.</p></div>
+</section>
+
+<!-- APIHIST -->
+<section class="view" id="v-apihist" style="--ac:#a3223f">
+  <div class="hero">
+    <span class="tag">قطرة عينية / أنفية معقمة</span>
+    <h1>أبيهيست</h1>
+    <div class="en">APIHIST · Antazoline + Naphazoline</div>
+    <p>مضاد للحساسية ومزيل للاحتقان في العين والأنف.</p>
+  </div>
+  <div class="facts">
+    <div><small>الحجم</small><b>10 مل</b></div>
+    <div><small>مكان الاستعمال</small><b>العين أو الأنف</b></div>
+    <div><small>بعد الفتح</small><b>تُتلف بعد 4 أسابيع</b></div>
+    <div><small>الحفظ</small><b>15–25°م، بعيداً عن الضوء</b></div>
+  </div>
+  <div class="card"><h2>لماذا يُستعمل؟</h2>
+    <ul><li>التهاب ملتحمة العين التحسسي: احمرار وحكة ودموع.</li><li>تهيّج ملتحمة العين.</li><li>احتقان الأنف والزكام.</li></ul></div>
+  <div class="card"><h2>كيف أستعمله؟</h2>
+    <ol class="steps"><li>اغسل يديك جيداً.</li><li><span><b>للعين:</b> قطرة إلى قطرتين في كل عين، 3 إلى 4 مرات يومياً.</span></li><li><span><b>للأنف:</b> للبالغين قطرة إلى قطرتين في كل فتحة أنف، كل 3 إلى 4 ساعات.</span></li><li>لا تتجاوز هذه الجرعات، واتبع تعليمات طبيبك إن اختلفت عنها.</li></ol>
+    <p class="note">للاستعمال القصير فقط: لا تستمر عليه أكثر من بضعة أيام إلا بتوجيه الطبيب.</p></div>
+  <div class="card warn"><h2>تنبيهات مهمة</h2>
+    <ul><li>استعماله في الأنف لمدة طويلة قد يعيد الاحتقان من جديد.</li><li>لا يُستعمل لمن لديه جلوكوما ضيقة الزاوية (مياه زرقاء) أو حساسية لأحد مكوناته.</li><li>استشر الطبيب قبل استعماله إذا كان لديك ارتفاع ضغط الدم أو مرض في القلب أو سكري أو فرط نشاط الغدة الدرقية.</li><li>لا تستعمله إذا كنت تتناول أدوية اكتئاب من نوع مثبطات MAO، أو توقفت عنها منذ أقل من 14 يوماً.</li><li>للأطفال والحامل والمرضع: بعد استشارة الطبيب فقط. للرضّع تحدد النشرة ألا تتجاوز الجرعة قطرة إلى قطرتين في اليوم.</li><li>يحتوي على مادة حافظة (كلوريد البنزالكونيوم): لا يُستعمل والعدسات اللاصقة اللينة في العين. انزعها قبل الاستعمال وانتظر 15 دقيقة على الأقل قبل إعادتها.</li><li>قد يسبب تشوّشاً مؤقتاً في الرؤية أو اتساعاً في البؤبؤ. انتظر حتى تتضح الرؤية قبل القيادة.</li><li>خصّص العبوة لشخص واحد، ولا تستعمل العبوة نفسها للعين والأنف معاً.</li></ul></div>
+  <div class="card"><h2>متى أراجع الطبيب؟</h2>
+    <ul><li>ألم في العين أو تغيّر في النظر أو ازدياد الاحمرار.</li><li>خفقان أو صداع شديد أو دوخة بعد الاستعمال.</li><li>عدم التحسّن خلال يومين إلى ثلاثة أيام.</li></ul></div>
+  <div class="card"><h2>التركيب</h2><p class="comp">كل 1 مل يحتوي على: <b>فوسفات الأنتازولين</b> (5 ملغم) و<b>هيدروكلوريد النافازولين</b> (0.25 ملغم). المادة الحافظة: كلوريد البنزالكونيوم (0.1 ملغم).<br>الشركة المصنّعة: عمّان للصناعات الدوائية (API)، الأردن.<br>مصدر المعلومات: النشرة المرفقة مع الدواء.</p></div>
+</section>
+
+<!-- CANDID -->
+<section class="view" id="v-candid" style="--ac:#0e7c9c">
+  <div class="hero">
+    <span class="tag">قطرة للأذن</span>
+    <h1>كانديد</h1>
+    <div class="en">CANDID · Clotrimazole 1% Ear Drops</div>
+    <p>مضاد للفطريات لعلاج التهاب الأذن الخارجية الفطري.</p>
+  </div>
+  <div class="facts">
+    <div><small>الحجم</small><b>15 مل</b></div>
+    <div><small>مكان الاستعمال</small><b>الأذن فقط</b></div>
+    <div><small>الجرعة على العبوة</small><b>4–5 قطرات، 3–4 مرات يومياً</b></div>
+    <div><small>الحفظ</small><b>أقل من 25°م، بعيداً عن الضوء</b></div>
+  </div>
+  <div class="card"><h2>لماذا يُستعمل؟</h2>
+    <ul><li>الالتهاب الفطري في قناة الأذن الخارجية.</li><li>أعراضه المعتادة: حكة في الأذن، إفرازات، وإحساس بانسداد.</li><li>الوقاية لدى السبّاحين، وقد يصفه الطبيب مع قطرات المضاد الحيوي أو الكورتيزون للأذن.</li></ul></div>
+  <div class="card"><h2>كيف أستعمله؟</h2>
+    <ol class="steps"><li>اثقب سدادة العبوة قبل أول استعمال، كما هو مكتوب على العلبة.</li><li>اغسل يديك، ودفّئ العبوة في كفّك دقيقة أو دقيقتين.</li><li>استلقِ على جنبك أو أمِل رأسك لتكون الأذن المصابة للأعلى.</li><li>ضع 4 إلى 5 قطرات في الأذن، 3 إلى 4 مرات يومياً، أو حسب تعليمات الطبيب.</li><li>ابقَ على وضعك بضع دقائق لتصل القطرة إلى داخل القناة.</li></ol></div>
+  <div class="card warn"><h2>تنبيهات مهمة</h2>
+    <ul><li>للأذن فقط. لا يوضع في العين ولا يُبلع.</li><li>إذا كان في طبلة الأذن ثقب فيُستعمل بحذر وبتوجيه الطبيب.</li><li>لا تستعمله إذا كانت لديك حساسية من أحد مكوناته.</li><li>أكمل المدة التي حددها الطبيب حتى لو زالت الأعراض.</li><li>حافظ على الأذن جافة أثناء العلاج، ولا تستعمل أعواد القطن داخلها.</li><li>لا تدع رأس القطارة يلمس الأذن أو أي سطح.</li><li>للأطفال والحامل والمرضع: بعد استشارة الطبيب.</li></ul></div>
+  <div class="card"><h2>متى أراجع الطبيب؟</h2>
+    <ul><li>ألم شديد في الأذن، أو حرارة، أو ضعف في السمع.</li><li>حرقة أو تهيّج شديد بعد وضع القطرة.</li><li>عدم التحسّن بعد أسبوع من العلاج.</li></ul></div>
+  <div class="card"><h2>التركيب</h2><p class="comp">يحتوي على: <b>كلوتريمازول</b> بتركيز 1% في قاعدة من البروبيلين جلايكول.<br>الشركة المصنّعة: جلينمارك للأدوية (Glenmark)، الهند.<br>مصدر المعلومات: النشرة المرفقة مع الدواء.</p></div>
+</section>
+
+<style>
+.foot{color:var(--mute);font-size:13.5px;line-height:1.8;padding-top:14px;margin-top:24px;border-top:1px solid var(--line)}
+.foot b{color:var(--brand)}
+</style>
+<footer class="foot"><b>وقاء</b> · معلومات توعوية مبسّطة لا تغني عن استشارة الطبيب أو الصيدلي ولا عن النشرة المرفقة مع الدواء.</footer>
+
+</div>
+<script>
+(function(){
+  var ids=['isotears','opticyclin','apisal','apihist','candid'];
+  function show(){
+    var h=(location.hash||'').replace('#','').toLowerCase();
+    var id=ids.indexOf(h)>-1?h:'home';
+    document.querySelectorAll('.view').forEach(function(v){v.classList.toggle('on',v.id==='v-'+id)});
+    document.getElementById('back').hidden=(id==='home');
+    window.scrollTo(0,0);
+  }
+  window.addEventListener('hashchange',show);show();
+})();
+</script>
+</body>
+</html>
